@@ -10,3 +10,6 @@ Below are some frequently asked questions and corresponding answers.
 
 *(originally answered [here](https://github.com/cjb/GitTorrent/issues/53))*
 
+**Q: What about pull requests, issues, forks ...?**
+
+**A:** These may be imported into the git repository using a tool such as https://github.com/joeyh/github-backup, but there is no code to handle them specially.
